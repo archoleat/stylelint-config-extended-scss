@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.11.12](https://github.com/archoleat/stylelint-config-extended-scss/compare/v1.11.11...v1.11.12) (2026-12-01)
+
+### Documentation
+
+* explain Node regression test entry points ([f7b1dec](https://github.com/archoleat/stylelint-config-extended-scss/commit/f7b1decc67b1b8dadc0cac30d512af47b12608de))
+
 ## [1.11.11](https://github.com/archoleat/stylelint-config-extended-scss/compare/v1.11.10...v1.11.11) (2026-11-09)
 
 ### Bug Fixes
