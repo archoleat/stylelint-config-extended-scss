@@ -47,7 +47,7 @@
     "stylelint": "^17.14.0"
   },
   "dependencies": {
-    "@archoleat/reglib": "^1.10.1",
+    "@archoleat/reglib": "^1.10.7",
     "prettier": "^3.9.4",
     "stylelint": "^17.14.0",
     "stylelint-config-standard-scss": "^17.0.0",
