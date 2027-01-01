@@ -2,14 +2,21 @@
   "compilerOptions": {
     "skipLibCheck": true,
     "noEmit": true,
-    "outDir": "",
     "lib": ["ESNext"],
     "target": "ESNext",
     "allowImportingTsExtensions": true,
-    "rewriteRelativeImportExtensions": true,
     "module": "NodeNext",
     "moduleResolution": "NodeNext",
-    "rootDir": "src",
+    "paths": {
+      "#config/*": ["./src/config/*"],
+      "#create-at-rule-parameters": ["./src/utils/create-at-rule/parameters.ts"],
+      "#create-rule-parameters": ["./src/utils/create-rule/parameters.ts"],
+      "#data/*": ["./src/data/*"],
+      "#properties/*": ["./src/config/properties/*"],
+      "#rules/*": ["./src/config/rules/*"],
+      "#utils/*": ["./src/utils/*"]
+    },
+    "types": ["node", "bun"],
     "disableReferencedProjectLoad": true,
     "allowUnreachableCode": false,
     "allowUnusedLabels": false,
@@ -22,6 +29,5 @@
     "noUnusedParameters": true,
     "strict": true
   },
-  "exclude": ["specs"],
-  "include": ["src"]
+  "include": ["src", "specs"]
 }

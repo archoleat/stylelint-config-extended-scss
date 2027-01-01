@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, test as spec } from 'bun:test';
 
-import { createRule } from '#utils/create-rule/create-rule.ts';
 import type { Parameters } from '#create-rule-parameters';
+import { createRule } from '#utils/create-rule/create-rule.ts';
 
 describe('Create Rule', () => {
   let rule: Function;

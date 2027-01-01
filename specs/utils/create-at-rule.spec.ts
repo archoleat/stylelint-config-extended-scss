@@ -1,16 +1,14 @@
 import { beforeEach, describe, expect, test as spec } from 'bun:test';
 
-import { createAtRule } from '#utils/create-at-rule/create-at-rule.ts';
 import type { Parameters } from '#create-at-rule-parameters';
+import { createAtRule } from '#utils/create-at-rule/create-at-rule.ts';
 
 describe('Create At Rule', () => {
   let atRule: Function;
 
   beforeEach(() => {
     atRule = async (parameters: Parameters) => {
-      const { name, hasBlock } = parameters;
-
-      const result = await createAtRule({ name, hasBlock });
+      const result = await createAtRule(parameters);
 
       expect(result.name).toBeTypeOf('string');
       expect(result.hasBlock).toBeTypeOf('boolean');
