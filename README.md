@@ -12,7 +12,6 @@
 ## Table of Contents
 
 - [Installation](#installation)
-- [Runtime](#runtime)
 - [Usage](#usage)
 - [Policy and Overrides](#policy-and-overrides)
 - [This Config](#this-config)
@@ -27,14 +26,7 @@ Extended shareable config for Stylelint with property sorting.
 bun i -D @archoleat/stylelint-config-extended-scss stylelint-define-config
 ```
 
-Requires Stylelint 17.14.0 or later within version 17.
-Stylelint 15 and 16 are not supported by the current dependencies.
-
-## Runtime
-
-This is an ES module loaded by Stylelint in Node.js. Follow the Node.js
-requirements of the installed Stylelint and plugins. Bun is used for
-repository tooling, not required to load the published configuration.
+Requires Stylelint 18.3.0 or later within version 18.
 
 ## Usage
 

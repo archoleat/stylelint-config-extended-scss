@@ -1,5 +1,4 @@
 import { describe, expect, test as spec } from 'bun:test';
-
 import stylelint from 'stylelint';
 
 import config from '../src/index.ts';

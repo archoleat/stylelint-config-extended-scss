@@ -1,5 +1,6 @@
 {
   "exclude": [
+    "bun.lock",
     "appearance.ts",
     "box-model.ts",
     "CHANGELOG.md",
@@ -16,7 +17,6 @@
     "semantic-pull-request-title.yaml",
     "svg.ts",
     "transitions.ts",
-    "typography.ts",
-    "patches/"
+    "typography.ts"
   ]
 }
